@@ -1,0 +1,135 @@
+.error{
+    color: red !important;
+}
+
+.error_msg,
+.success_msg {
+    display: none;
+}
+
+.error_msg {
+    color: red;
+}
+
+.dataTables_paginate .pagination li {
+    margin: 0 15px !important;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 34px;
+    height: 18px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.switch .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 34px;
+}
+
+.switch .slider:before {
+    position: absolute;
+    content: "";
+    height: 14px;
+    /* Adjusted to fit smaller size */
+    width: 14px;
+    /* Adjusted to fit smaller size */
+    left: 2px;
+    bottom: 2px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+
+}
+
+/* .switch input:checked + .slider {
+    background-color: #2196F3;
+} */
+
+.switch input:checked+.slider:before {
+    transform: translateX(16px);
+    /* Adjust to fit smaller width */
+}
+
+
+.slider,
+.slider-sm {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 4px;
+    right: 0;
+    bottom: 0;
+    background-color: #D9D9D9;
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+}
+
+.slider:before,
+.slider-sm:before {
+    position: absolute;
+    content: '';
+    height: 18px;
+    width: 18px;
+    left: 4px;
+    bottom: 4px;
+    background-color: #fff;
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+}
+
+.slider-sm:before {
+    height: 15px;
+    width: 15px;
+}
+
+input:checked+.slider,
+input:checked+.slider-sm {
+    background-color: green;
+}
+
+input:focus+.slider,
+input:focus+.slider-sm {
+    box-shadow: 0 0 1px var(--green);
+}
+
+input:checked+.slider:before,
+input:checked+.slider-sm:before {
+    -webkit-transform: translateX(20px);
+    -ms-transform: translateX(20px);
+    transform: translateX(20px);
+}
+
+.slider.round,
+.slider-sm.round-sm {
+    border-radius: 34px;
+}
+
+.slider.round:before,
+.slider-sm.round-sm:before {
+    border-radius: 50%;
+}
+
+.ck-editor__editable[role="textbox"] {
+    /* editing area */
+    min-height: 200px;
+    resize: both;
+}
+.ck-content .image {
+    /* block images */
+    max-width: 80%;
+    margin: 20px auto;
+}
